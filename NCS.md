@@ -1,5 +1,6 @@
 [schedule check](https://github.com/ttobaegi/career-logs/issues/2)
 
+# LG
 ## PART 1. 언어이해
 
 | PART 1 | 언어이해|
@@ -59,3 +60,5 @@
 ## PART 4. 창의수리
 ### 4-1.수열추리
 ### 4-2. 응용계산
+
+# 
