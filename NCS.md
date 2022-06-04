@@ -1,6 +1,6 @@
 [schedule check](https://github.com/ttobaegi/career-logs/issues/2)
 
-# LG
+`LG`
 ## PART 1. 언어이해
 
 | PART 1 | 언어이해|
