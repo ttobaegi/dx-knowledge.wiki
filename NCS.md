@@ -1,6 +1,6 @@
 [schedule check](https://github.com/ttobaegi/career-logs/issues/2)
 
-`LG`
+####`LG` : 언어이해/언어추리/자료해석/창의수리
 ## PART 1. 언어이해
 
 | PART 1 | 언어이해|
