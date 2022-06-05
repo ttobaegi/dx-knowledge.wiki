@@ -1,3 +1,5 @@
+> [_Source_](https://docs.microsoft.com/en-us/learn/paths/realize-integrated-analytical-solutions-with-azure-synapse-analytics/)
+
 ## Azure Synapse Analytics
 
 |Azure Synapse Analytics | 데이터 웨어하우징, 빅 데이터 분석, 데이터 통합 및 시각화를 단일 환경으로 결합하는 통합 분석 플랫폼|
