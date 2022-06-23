@@ -58,6 +58,8 @@
 4. 가용성 Availability : 시스템에서 제공되는 서비스가 다운되지 않고 정상적으로 유지되는 시간
 
 
+<br><br>
+
 
 ### DBMS 분석
 
@@ -87,7 +89,7 @@
 - ODBC _Open Database Connectivity_ 마이크로소프트사가 개발한 DB 접근을 위한 응용 프로그램 인터페이스
 
 
-<br><br>
+<br><br><br><br>
 
 ## 2. 요구사항 확인
 ### 요구사항의 개념
