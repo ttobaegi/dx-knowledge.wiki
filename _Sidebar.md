@@ -1,6 +1,10 @@
 ## CS Knowledges
 ### [CS Knowledges Ⅰ. 소프트웨어 설계](https://github.com/ttobaegi/dx-knowledge/wiki/CS-Knowledges-%E2%85%A0.-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%84%A4%EA%B3%84)
 * [Chapter 01 요구사항 확인](https://github.com/ttobaegi/dx-knowledge/wiki/CS-Knowledges-%E2%85%A0.-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%84%A4%EA%B3%84#chapter-01-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%ED%99%95%EC%9D%B8)
+  * [플랫폼 성능 특성]()
+  * [요구사항]()
+  * [객체지향 분석]()
+  
 * [Chapter 02 화면 설계](https://github.com/ttobaegi/dx-knowledge/wiki/CS-Knowledges-%E2%85%A0.-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%84%A4%EA%B3%84#chapter-02-%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84)
 <br>
 
