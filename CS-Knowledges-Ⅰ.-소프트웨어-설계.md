@@ -515,11 +515,11 @@
 
 #### 💯 미들웨어의 분류
 1. DB 미들웨어 : 애플리케이션 - DB
-2. 💯 **원격 프로시저 호출 RFC Remote Procedure Call** : 애플리케이션 - 애플리케이션, 원격 애플리케이션 연동시키는 경우 많이 이용
-3. 메시지 지향 미들웨어 MOM Message-Oriented Middleware : 애플리케이션 - 미들웨어
-4. 💯 **트랜잭션 처리 TP Transaction Processing 모니터** : 통신량 많은 클라이언트와 서버 사이에 위치, 통신부하를 효과적 분배
+2. 💯 **원격 프로시저 호출 RFC Remote Procedure Call** : **애플리케이션 - 애플리케이션**, **원격** 애플리케이션 연동시키는 경우 많이 이용
+3. 메시지 지향 미들웨어 MOM Message-Oriented Middleware : **애플리케이션 - 미들웨어**
+4. 💯 **트랜잭션 처리 TP Transaction Processing 모니터** : **통신량 많은 클라이언트와 서버 사이에 위치, 통신부하를 효과적 분배**
 5. WAS Web Application Server : 클라이언트로부터 웹 서버가 요청 받으면 애플리케이션 로직 수행 후 웹 서버로 다시 반환
-6. ORB Object Request Broker : 객체지향 미들웨어, 분산 컴퓨팅 환경에서 프로그래머에게 다른 컴퓨터 프로그램을 네트워크를 통해 호출할 수 있다. 
+6. ORB Object Request Broker : 객체지향 미들웨어, 분산 컴퓨팅 환경에서 프로그래머에게 다른 컴퓨터 프로그램을 네트워크를 통해 호출 가능
 
 <br><br><br><br><br><br>
 
