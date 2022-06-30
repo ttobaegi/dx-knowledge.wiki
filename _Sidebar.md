@@ -4,7 +4,6 @@
   * [플랫폼 성능 특성]()
   * [요구사항]()
   * [객체지향 분석]()
-  
 * [Chapter 02 화면 설계](https://github.com/ttobaegi/dx-knowledge/wiki/CS-Knowledges-%E2%85%A0.-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%84%A4%EA%B3%84#chapter-02-%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84)
 * [Chapter 03 애플리케이션 설계](https://github.com/ttobaegi/dx-knowledge/wiki/CS-Knowledges-%E2%85%A0.-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%84%A4%EA%B3%84#-chapter-03-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%84%A4%EA%B3%84)
 * [Chapter 04 인터페이스 설계](https://github.com/ttobaegi/dx-knowledge/wiki/CS-Knowledges-%E2%85%A0.-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%84%A4%EA%B3%84#chapter-04-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84)
