@@ -355,8 +355,18 @@
 <br><br><br><br><br>
  
 ## 02 인터페이스 기능 구현
-
-
+### 인터페이스 보안 
+- 인터페이스 보안 : **스니핑**, 무결성 낮추는 변조에 대한 취약성으로부터 보호
+#### 💯 인터페이스 보안 기능
+1. **인증 보안(보안토큰) 수행**
+2. **암호화**
+3. **민감 정보의 가상화를 통한 비식별화 조치**
+4. **이상 거래 탐지**
+#### 인터페이스 데이터의 보안
+1. **IPSec (IP Security) : 스니핑 공격에 대한 대응 방안**
+2. SSL (Secure Socket Layer)
+3. TLS (Transport Layer Security)
+4. S-HTTP (Secure HyperText Transfer Protocol)
 
 <br><br><br><br><br>
  
